@@ -1,3 +1,42 @@
 # Lessons Index
 
+## Module 1 - Pi Agent 基础
+
 - `01-pi-agent-bootstrap`
+- `02-tool-use-and-task-loop` (规划中)
+
+## Module 2 - Context Engineering
+
+- `03-context-design-basics` (规划中)
+- `04-context-fix-and-optimization` (规划中)
+
+## Module 3 - Pi Coding Agent
+
+- `05-coding-agent-workflow` (规划中)
+- `06-coding-quality-and-safety` (规划中)
+
+## Module 4 - Pi Dynamic Workflow
+
+- `07-dynamic-workflow-modeling` (规划中)
+- `08-recovery-and-long-running-tasks` (规划中)
+
+## Module 5 - 知识库与 RAG
+
+- `09-rag-integration` (规划中)
+
+## Module 6 - Multi-Agent
+
+- `10-multi-agent-collaboration` (规划中)
+
+## Module 7 - 微信生态集成
+
+- `11-weixin-bot-protocol-integration` (规划中)
+- `12-wechat-miniprogram-ai-integration` (规划中)
+
+## Module 8 - 观测与评估
+
+- `13-langfuse-observability-and-eval` (规划中)
+
+## Module 9 - 毕业项目
+
+- `capstone-rethinkai-growth-agent` (规划中)
