@@ -73,30 +73,37 @@
 - 实操：构建 3 角色协作链路
 - 产出：一个可观测的多 Agent Demo
 
-## 模块 8：微信生态集成
+## 模块 8：MCP 与 Skill 体系
 
-### Lesson 12：微信协议接入（weixin-bot-api）
+### Lesson 12：MCP 基础与 Skill 设计
+- 内容：MCP 协议角色、工具发现、Skill 封装边界
+- 实操：把一个业务能力封装成可复用 Skill
+- 产出：MCP Skill MVP（含调用示例与约束）
+
+## 模块 9：微信生态集成
+
+### Lesson 13：微信协议接入（weixin-bot-api）
 - 内容：消息收发协议、事件处理、安全与限流
 - 实操：把 Agent 能力接入微信 Bot 通道
 - 产出：微信 Bot MVP
 - 参考：
   - <https://github.com/hao-ji-xing/openclaw-weixin/blob/main/weixin-bot-api.md>
 
-### Lesson 13：微信小程序 AI 能力集成
+### Lesson 14：微信小程序 AI 能力集成
 - 内容：小程序 AI 接口能力边界、会话体验设计
 - 实操：将 Agent 服务封装为小程序端可调用能力
 - 产出：小程序 AI 交互 Demo
 - 参考：
   - <https://developers.weixin.qq.com/miniprogram/dev/ai/guide.html>
 
-## 模块 9：观测与评估（Langfuse）
+## 模块 10：观测与评估（Langfuse）
 
-### Lesson 14：Agent 可观测性与评估体系
+### Lesson 15：Agent 可观测性与评估体系
 - 内容：Trace、Prompt 版本、成本、质量评估
 - 实操：接入 Langfuse，建立“观测-评估-优化”闭环
 - 产出：课程统一观测面板与评估报告模板
 
-## 模块 10：毕业项目（RethinkAI 增长实战）
+## 模块 11：毕业项目（RethinkAI 增长实战）
 
 ### Capstone：RethinkAI Growth Agent
 
