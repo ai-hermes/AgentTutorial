@@ -36,15 +36,20 @@
 
 - `12-mcp-skill-design-and-implementation` (规划中)
 
-## Module 9 - 微信生态集成
+## Module 9 - 多模态 Agent 能力
 
-- `13-weixin-bot-protocol-integration` (规划中)
-- `14-wechat-miniprogram-ai-integration` (规划中)
+- `13-multimodal-input-and-understanding` (规划中)
+- `14-multimodal-output-and-interaction` (规划中)
 
-## Module 10 - 观测与评估
+## Module 10 - 微信生态集成
 
-- `15-langfuse-observability-and-eval` (规划中)
+- `15-weixin-bot-protocol-integration` (规划中)
+- `16-wechat-miniprogram-ai-integration` (规划中)
 
-## Module 11 - 毕业项目
+## Module 11 - 观测与评估
+
+- `17-langfuse-observability-and-eval` (规划中)
+
+## Module 12 - 毕业项目
 
 - `capstone-rethinkai-growth-agent` (规划中)

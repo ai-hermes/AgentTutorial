@@ -34,13 +34,15 @@
 - Multi-Agent 协作样例
 - MCP Skill MVP
 
-## Phase 4：渠道与观测打通（Week 6）
+## Phase 4：多模态与渠道打通（Week 6）
 
-- [ ] 完成模块 9-10（Lesson 13-15）
+- [ ] 完成模块 9-11（Lesson 13-17）
+- [ ] 跑通多模态输入与输出链路
 - [ ] 接入微信生态（协议 + 小程序 AI）
 - [ ] 接入 Langfuse 观测评估
 
 交付物：
+- 多模态 Agent Demo（文/图/音）
 - 微信接入 Demo
 - Langfuse 观测面板
 

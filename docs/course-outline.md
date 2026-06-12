@@ -80,30 +80,42 @@
 - 实操：把一个业务能力封装成可复用 Skill
 - 产出：MCP Skill MVP（含调用示例与约束）
 
-## 模块 9：微信生态集成
+## 模块 9：多模态 Agent 能力
 
-### Lesson 13：微信协议接入（weixin-bot-api）
+### Lesson 13：多模态输入与理解（文本/图像/音频）
+- 内容：多模态任务拆解、输入标准化、跨模态对齐
+- 实操：实现“文+图+音”统一理解的 Agent 管道
+- 产出：多模态输入适配层与样例数据集
+
+### Lesson 14：多模态输出与交互编排
+- 内容：多模态响应设计、结构化输出、延迟与成本权衡
+- 实操：生成图文摘要/语音播报/可视化报告
+- 产出：多模态响应模板与体验规范
+
+## 模块 10：微信生态集成
+
+### Lesson 15：微信协议接入（weixin-bot-api）
 - 内容：消息收发协议、事件处理、安全与限流
 - 实操：把 Agent 能力接入微信 Bot 通道
 - 产出：微信 Bot MVP
 - 参考：
   - <https://github.com/hao-ji-xing/openclaw-weixin/blob/main/weixin-bot-api.md>
 
-### Lesson 14：微信小程序 AI 能力集成
+### Lesson 16：微信小程序 AI 能力集成
 - 内容：小程序 AI 接口能力边界、会话体验设计
 - 实操：将 Agent 服务封装为小程序端可调用能力
 - 产出：小程序 AI 交互 Demo
 - 参考：
   - <https://developers.weixin.qq.com/miniprogram/dev/ai/guide.html>
 
-## 模块 10：观测与评估（Langfuse）
+## 模块 11：观测与评估（Langfuse）
 
-### Lesson 15：Agent 可观测性与评估体系
+### Lesson 17：Agent 可观测性与评估体系
 - 内容：Trace、Prompt 版本、成本、质量评估
 - 实操：接入 Langfuse，建立“观测-评估-优化”闭环
 - 产出：课程统一观测面板与评估报告模板
 
-## 模块 11：毕业项目（RethinkAI 增长实战）
+## 模块 12：毕业项目（RethinkAI 增长实战）
 
 ### Capstone：RethinkAI Growth Agent
 
