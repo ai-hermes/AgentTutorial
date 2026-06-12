@@ -1,9 +1,19 @@
-# 05-short-to-long-running-agent
+# Module 05 - 从短程到长程 Agent
 
 ## 模块目标
 
+理解短程任务 Agent 与长程目标 Agent 的架构差异，掌握记忆层、计划层、执行层的分层设计，完成一次架构升级实战。
+
 ## 覆盖课程
+
+- Lesson 09 - 短程 Agent 到长程 Agent 的架构演进（规划中）
 
 ## 交付物
 
+- 短程/长程 Agent 对比实现
+- 架构选型清单
+
 ## 评估标准
+
+- 能说明何时该用短程 Agent、何时需要长程 Agent
+- 长程 Agent 能跨多轮会话维持目标与记忆一致性
