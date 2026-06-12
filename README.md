@@ -32,9 +32,24 @@
 - 一套基于 Langfuse 的观测与评估闭环
 - 一个可用于个人 IP 与产品增长的毕业项目案例
 
+## 仓库结构
+
+```text
+.
+├── docs/
+│   ├── overview/
+│   ├── planning/
+│   └── capstone/
+├── modules/
+├── lessons/
+└── templates/
+```
+
 ## 文档导航
 
-- 课程大纲：[docs/course-outline.md](./docs/course-outline.md)
-- 里程碑规划：[docs/roadmap.md](./docs/roadmap.md)
+- 课程总纲：[docs/overview/course-outline.md](./docs/overview/course-outline.md)
+- 里程碑规划：[docs/planning/roadmap.md](./docs/planning/roadmap.md)
+- 毕业项目说明：[docs/capstone/rethinkai-growth-agent.md](./docs/capstone/rethinkai-growth-agent.md)
+- 模块导航：[modules/README.md](./modules/README.md)
 - 课程索引：[lessons/README.md](./lessons/README.md)
 - 教程模板：[templates/tutorial-template.md](./templates/tutorial-template.md)

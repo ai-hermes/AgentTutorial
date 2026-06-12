@@ -14,7 +14,7 @@
 
 - `README.md`
 - `CONTRIBUTING.md`
-- `docs/roadmap.md`
+- `docs/planning/roadmap.md`
 - `templates/tutorial-template.md`
 
 ## 验证
