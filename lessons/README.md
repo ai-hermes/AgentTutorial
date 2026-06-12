@@ -20,23 +20,27 @@
 - `07-dynamic-workflow-modeling` (规划中)
 - `08-recovery-and-long-running-tasks` (规划中)
 
-## Module 5 - 知识库与 RAG
+## Module 5 - 从短程到长程 Agent
 
-- `09-rag-integration` (规划中)
+- `09-short-to-long-running-agent` (规划中)
 
-## Module 6 - Multi-Agent
+## Module 6 - 知识库与 RAG
 
-- `10-multi-agent-collaboration` (规划中)
+- `10-rag-integration` (规划中)
 
-## Module 7 - 微信生态集成
+## Module 7 - Multi-Agent
 
-- `11-weixin-bot-protocol-integration` (规划中)
-- `12-wechat-miniprogram-ai-integration` (规划中)
+- `11-multi-agent-collaboration` (规划中)
 
-## Module 8 - 观测与评估
+## Module 8 - 微信生态集成
 
-- `13-langfuse-observability-and-eval` (规划中)
+- `12-weixin-bot-protocol-integration` (规划中)
+- `13-wechat-miniprogram-ai-integration` (规划中)
 
-## Module 9 - 毕业项目
+## Module 9 - 观测与评估
+
+- `14-langfuse-observability-and-eval` (规划中)
+
+## Module 10 - 毕业项目
 
 - `capstone-rethinkai-growth-agent` (规划中)

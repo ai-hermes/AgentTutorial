@@ -23,16 +23,18 @@
 
 ## Phase 3：知识与协作升级（Week 5）
 
-- [ ] 完成模块 5-6（Lesson 09-10）
+- [ ] 完成模块 5-7（Lesson 09-11）
+- [ ] 跑通短程 Agent 到长程 Agent 的升级链路
 - [ ] 跑通知识库检索与多 Agent 协作
 
 交付物：
+- 短程/长程 Agent 对比 Demo
 - RAG Agent
 - Multi-Agent 协作样例
 
 ## Phase 4：渠道与观测打通（Week 6）
 
-- [ ] 完成模块 7-8（Lesson 11-13）
+- [ ] 完成模块 8-9（Lesson 12-14）
 - [ ] 接入微信生态（协议 + 小程序 AI）
 - [ ] 接入 Langfuse 观测评估
 

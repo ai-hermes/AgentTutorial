@@ -14,11 +14,12 @@
 2. **Context Engineering（上下文工程）**
 3. **Pi Coding Agent**
 4. **Pi Dynamic Workflow**
-5. **知识库与 RAG**
-6. **Multi-Agent 协作系统**
-7. **微信生态集成（协议 + 小程序 AI）**
-8. **观测与评估（Langfuse）**
-9. **毕业项目：RethinkAI 增长实战**
+5. **从短程到长程 Agent**
+6. **知识库与 RAG**
+7. **Multi-Agent 协作系统**
+8. **微信生态集成（协议 + 小程序 AI）**
+9. **观测与评估（Langfuse）**
+10. **毕业项目：RethinkAI 增长实战**
 
 ## 学习产出
 

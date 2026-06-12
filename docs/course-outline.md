@@ -52,44 +52,51 @@
 - 实操：构建“可恢复”的多步骤任务
 - 产出：故障注入与恢复演示
 
-## 模块 5：知识库与 RAG
+## 模块 5：从短程到长程 Agent
 
-### Lesson 09：知识库接入与问答增强
+### Lesson 09：短程 Agent 到长程 Agent 的架构演进
+- 内容：短程任务、长程目标、记忆层、计划层、执行层
+- 实操：把“单轮任务 Agent”升级为“多轮持续执行 Agent”
+- 产出：短程/长程 Agent 对比实现与选型清单
+
+## 模块 6：知识库与 RAG
+
+### Lesson 10：知识库接入与问答增强
 - 内容：文档切分、索引、检索、答案约束
 - 实操：把业务知识接入 Agent
 - 产出：RAG 版问答 Agent
 
-## 模块 6：Multi-Agent 协作系统
+## 模块 7：Multi-Agent 协作系统
 
-### Lesson 10：多 Agent 分工与协同
+### Lesson 11：多 Agent 分工与协同
 - 内容：Planner/Executor/Reviewer 角色设计
 - 实操：构建 3 角色协作链路
 - 产出：一个可观测的多 Agent Demo
 
-## 模块 7：微信生态集成
+## 模块 8：微信生态集成
 
-### Lesson 11：微信协议接入（weixin-bot-api）
+### Lesson 12：微信协议接入（weixin-bot-api）
 - 内容：消息收发协议、事件处理、安全与限流
 - 实操：把 Agent 能力接入微信 Bot 通道
 - 产出：微信 Bot MVP
 - 参考：
   - <https://github.com/hao-ji-xing/openclaw-weixin/blob/main/weixin-bot-api.md>
 
-### Lesson 12：微信小程序 AI 能力集成
+### Lesson 13：微信小程序 AI 能力集成
 - 内容：小程序 AI 接口能力边界、会话体验设计
 - 实操：将 Agent 服务封装为小程序端可调用能力
 - 产出：小程序 AI 交互 Demo
 - 参考：
   - <https://developers.weixin.qq.com/miniprogram/dev/ai/guide.html>
 
-## 模块 8：观测与评估（Langfuse）
+## 模块 9：观测与评估（Langfuse）
 
-### Lesson 13：Agent 可观测性与评估体系
+### Lesson 14：Agent 可观测性与评估体系
 - 内容：Trace、Prompt 版本、成本、质量评估
 - 实操：接入 Langfuse，建立“观测-评估-优化”闭环
 - 产出：课程统一观测面板与评估报告模板
 
-## 模块 9：毕业项目（RethinkAI 增长实战）
+## 模块 10：毕业项目（RethinkAI 增长实战）
 
 ### Capstone：RethinkAI Growth Agent
 
